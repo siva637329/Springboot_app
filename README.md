@@ -6,6 +6,7 @@ Pharmacy Management System (Spring Boot Application)
 
 This is a Spring Boot based Pharmacy Management System developed using Java, Spring Boot, and REST API.
 It is used to manage pharmacy products digitally with CRUD operations.
+http://localhost:8086
 
 The application allows users to:
 
